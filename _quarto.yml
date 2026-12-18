@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "Ella Smith - Data Science Portfolio "
+  title: "Ella Smith - Data Science Portfolio"
   favicon: Images/favicon.png
   back-to-top-navigation: true
   repo-url: https://github.com/ellaems9/ellaems9.github.io
